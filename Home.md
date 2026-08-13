@@ -1,5 +1,5 @@
 <!-- Generated from /docs by build/publish-wiki.mjs — edit there, not here. -->
-# 9A Smart Connect — User & Technical Manual
+# 9A Smart Connect — User & Technical Manual TEST
 
 Welcome to the **9A Smart Connect** manual. 9A Smart Connect is the information-integration
 framework that connects Microsoft Dynamics 365 Finance & Operations to the outside world —
