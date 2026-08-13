@@ -9,7 +9,7 @@ The processor ties together the *data handler* (what shape the data takes), the 
 
 | Field | Meaning |
 | --- | --- |
-| **Processor Id** | The unique identifier for the processor. This is a test to see if this works|
+| **Processor Id** | The unique identifier for the processor.|
 | **Data handler** | The class that determines how the data is handled. Its name shows the direction, e.g. `NANHandlerOutER` = outbound Electronic Reporting. |
 | **Connector Id** | The connector the processor uses to get or send data. |
 | **Use queue** | Enqueue messages so that, on failure, the process can simply be retried. |
